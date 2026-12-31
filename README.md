@@ -22,10 +22,12 @@
 ## Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0543-diameter-of-binary-tree](https://github.com/Saranya2006-py/leetcode-solutions/tree/main/0543-diameter-of-binary-tree/) | Easy |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/Saranya2006-py/leetcode-solutions/tree/main/1448-count-good-nodes-in-binary-tree/) | Medium |
 ## Depth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0543-diameter-of-binary-tree](https://github.com/Saranya2006-py/leetcode-solutions/tree/main/0543-diameter-of-binary-tree/) | Easy |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/Saranya2006-py/leetcode-solutions/tree/main/1448-count-good-nodes-in-binary-tree/) | Medium |
 ## Breadth-First Search
 | Problem Name | Difficulty |
@@ -35,9 +37,14 @@
 ## Binary Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0543-diameter-of-binary-tree](https://github.com/Saranya2006-py/leetcode-solutions/tree/main/0543-diameter-of-binary-tree/) | Easy |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/Saranya2006-py/leetcode-solutions/tree/main/1448-count-good-nodes-in-binary-tree/) | Medium |
 ## Matrix
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0994-rotting-oranges](https://github.com/Saranya2006-py/leetcode-solutions/tree/main/0994-rotting-oranges/) | Medium |
+## DP on Trees
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0543-diameter-of-binary-tree](https://github.com/Saranya2006-py/leetcode-solutions/tree/main/0543-diameter-of-binary-tree/) | Easy |
 <!---LeetCode Topics End-->
