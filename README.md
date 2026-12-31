@@ -6,6 +6,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0518-coin-change-ii](https://github.com/Saranya2006-py/leetcode-solutions/tree/main/0518-coin-change-ii/) | Medium |
+| [0994-rotting-oranges](https://github.com/Saranya2006-py/leetcode-solutions/tree/main/0994-rotting-oranges/) | Medium |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -29,9 +30,14 @@
 ## Breadth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0994-rotting-oranges](https://github.com/Saranya2006-py/leetcode-solutions/tree/main/0994-rotting-oranges/) | Medium |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/Saranya2006-py/leetcode-solutions/tree/main/1448-count-good-nodes-in-binary-tree/) | Medium |
 ## Binary Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/Saranya2006-py/leetcode-solutions/tree/main/1448-count-good-nodes-in-binary-tree/) | Medium |
+## Matrix
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0994-rotting-oranges](https://github.com/Saranya2006-py/leetcode-solutions/tree/main/0994-rotting-oranges/) | Medium |
 <!---LeetCode Topics End-->
