@@ -51,4 +51,20 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1791-find-center-of-star-graph](https://github.com/Saranya2006-py/leetcode-solutions/tree/main/1791-find-center-of-star-graph/) | Easy |
+## Hash Table
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0567-permutation-in-string](https://github.com/Saranya2006-py/leetcode-solutions/tree/main/0567-permutation-in-string/) | Medium |
+## Two Pointers
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0567-permutation-in-string](https://github.com/Saranya2006-py/leetcode-solutions/tree/main/0567-permutation-in-string/) | Medium |
+## String
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0567-permutation-in-string](https://github.com/Saranya2006-py/leetcode-solutions/tree/main/0567-permutation-in-string/) | Medium |
+## Sliding Window
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0567-permutation-in-string](https://github.com/Saranya2006-py/leetcode-solutions/tree/main/0567-permutation-in-string/) | Medium |
 <!---LeetCode Topics End-->
